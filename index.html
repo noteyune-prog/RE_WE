@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>위즈덤하우스</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/index.js" defer></script>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+  <header>
+    <div class="logo-wrap">
+      <div class="login">
+        <a href="#">LOGIN  | </a>
+        <a href="#">ENG</a>
+      </div>
+      </div>
+      <img class="logo" src="images/logo-00.png" alt="로고">
+      <img class="logog" src="images/logo-88.png" alt="로고2">
+      <img class="logogogo" src="images/logogogo.png" alt="로고3">
+
+      <nav class="main">
+        <ul class="main-menu">
+          <li>
+            <a href="#" class="pop">도서</a>
+            <div class="sub-menu">
+              <ul class="sub-inner1">
+                <li>도서 홈</li>
+                <li class="has-depth">
+                  책 소개
+                  <ul class="depth-menu">
+                    <li>베스트 셀러</li>
+                    <li>새로 나온 책</li>
+                    <li>분야별 도서</li>
+                    <li>작가 소개</li>
+                  </ul>
+                </li>
+                <li>연재</li>
+                <li>강연/북클럽/이벤트</li>
+                <li>아하레터</li>
+              </ul>
+            </div>
+          </li>
+
+          <li>
+  <a href="#" class="pop">키즈</a>
+  <div class="sub-menu">
+    <ul class="sub-inner2">
+      <li>키즈 홈</li>
+
+      <li class="has-depth">
+        책 소개
+        <ul class="depth-menu">
+          <li>베스트 셀러</li>
+          <li>새로 나온 책</li>
+          <li>분야별 도서</li>
+          <li>작가 소개</li>
+        </ul>
+      </li>
+      <li class="has-depth">
+        한 학기 한 권 읽기
+        <ul class="depth-menu">
+          <li>1학년</li>
+          <li>2학년</li>
+          <li>3학년</li>
+          <li>4학년</li>
+          <li>5학년</li>
+          <li>6학년</li>
+          <li>중/고등</li>
+        </ul>
+      </li>
+
+      <li class="has-depth">
+        도서관 지원
+        <ul class="depth-menu">
+          <li>원화 전시</li>
+          <li>작가와의 만남</li>
+          <li>독서 활동 자료실</li>
+          <li>책뷰</li>
+        </ul>
+      </li>
+
+      <li>워크숍</li>
+      <li>북토크</li>
+    </ul>
+  </div>
+</li>
+
+    <li>
+      <a href="#" class="pop">웹툰</a>
+      <div class="sub-menu">
+        <ul class="sub-inner3">
+          <li>사업 소개</li>
+          <li>전체 작품</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <a href="#" class="pop">웹소설</a>
+      <div class="sub-menu">
+        <ul class="sub-inner4">
+          <li>사업 소개</li>
+          <li>전체 작품</li>
+        </ul>
+      </div>
+    </li>
+    </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container1">
+      <div class="arrow-left"></div>
+      <div class="arrow-right"></div>
+      <h2 class="visually-hidden">메인 슬라이드</h2>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="images/slide-img1.jpg" alt="1"></div>
+          <div class="swiper-slide"><img src="images/slide-img2.jpg" alt="2"></div>
+          <div class="swiper-slide"><img src="images/slide-img3.jpg" alt="3"></div>
+          <div class="swiper-slide"><img src="images/slide-img4.jpg" alt="4"></div>
+          <div class="swiper-slide"><img src="images/slide-img5.jpg" alt="5"></div>
+
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <script>
+      const swiper = new Swiper('.mySwiper', {
+        loop: true,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        slidesPerView: 1.5,
+        centeredSlides: true,
+      });
+    </script>
+
+
+    <!-- 도서베스트 -->
+
+    <section class="container2">
+      <h2 class="section-title2"> 도서 베스트</h2>
+      <div class="book-list">
+        <div class="book-itemo">
+          <a href="#"><img src="images/bestbook_note.jpg" alt="필사노트"></a>
+          <p class="title"><b>하루 한 장 나의 어휘력을 위한 필사 노트</b></p>
+          <p class="name">유선경</p>
+        </div>
+        <div class="book-itemo">
+          <a href="#"><img src="images/bestbook_pagha.jfif" alt="파과"></a>
+          <p class="title"><b>파과</b></p>
+          <p class="name">구병모</p>
+        </div>
+        <div class="book-itemo">
+          <a href="#"><img src="images/best1.jfif" alt="장자"></a>
+          <p class="title"><b>삶의 실력, 장자 </b></p>
+          <p class="name">최진석</p>
+        </div>
+        <div class="book-itemo">
+          <a href="#"><img src="images/best2.png" alt="버터밀크 그래비티"></a>
+          <p class="title"><b>버터밀크 그래비티</b></p>
+          <p class="name">에드워드 리</p>
+        </div>
+        <div class="book-itemo">
+          <a href="#"><img src="images/best3.jfif" alt="고독한 용의자자"></a>
+          <p class="title"><b>고독한 용의자자</b></p>
+          <p class="name">찬호께이</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 키즈베스트 -->
+    <section class="container3">
+      <h2 class="section-title3">키즈 베스트</h2>
+      <h4 class="section-min">더 보기</h4>
+      <div class="book-list">
+        <div class="book-item">
+          <a href="#"><img src="images/kidsbook_biskit.jfif" alt="비스킷"></a>
+          <p class="title"><b>비스킷</b></p>
+          <p class="name">김선미</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/kidsbook_15.jfif" alt="오백년째 열다섯"></a>
+          <p class="title"><b>오백 년째 열다섯</b></p>
+          <p class="name">김혜정</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/kidsbook_meet.jfif" alt="우리는 언제나 다시만나"></a>
+          <p class="title"><b>우리는 언제나 다시 만나</b></p>
+          <p class="name">윤여림 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/Kidsbook_talk.jfif" alt="상처받지 않고 말하는 법"></a>
+          <p class="title"><b>나도 상처 받지 않고 친구도 상처 받지 않는 말하...</b></p>
+          <p class="name">강승임 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/kidsbook_red.jfif" alt="빨간내복야코 맞춤법 책"></a>
+          <p class="title"><b>빨간내복야코 맞춤법 절대 안 틀리는 책 2</b></p>
+          <p class="name">이영아 외 3명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/kidsbook_macgapin.jfif" alt="소 맥거핀 인체 친구들"></a>
+          <p class="title"><b>소맥거핀의 인체 친구들 3: 뉴런, 번쩍 배송을 부탁해!</b></p>
+          <p class="name">샌드박스네트워크 외 4명</p>
+        </div>
+        </div>
+    </section>
+
+    <!-- 웹툰베스트-->
+    <section class="container4">
+        <h2 class="section-title4">웹툰 베스트</h2>
+      <h4 class="section-min">더 보기</h4>
+      <div class="book-list">
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_lady.jfif" alt="레이디 투 퀸"></a>
+          <p class="title"><b>레이디 투 퀸</b></p>
+          <p class="name">김소현 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_11years.jfif" alt="11년 후 우리는"></a>
+          <p class="title"><b>11년 후 우리는</b></p>
+          <p class="name">이재이</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_sweet.jfif" alt="달콤살벌한 부부"></a>
+          <p class="title"><b>달콤살벌한 부부</b></p>
+          <p class="name">장그린 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_physical.jfif" alt="황후궁 체대생"></a>
+          <p class="title"><b>황후궁 체대생</b></p>
+          <p class="name">진야기 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_Queen.jfif" alt="여왕 쎄시아의 반바지"></a>
+          <p class="title"><b>여왕 쎄시아의 반바지</b></p>
+          <p class="name">재겸 외 1명</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webtoon_wife.jfif" alt="괴물 황태자의 아내가 되었습니다"></a>
+          <p class="title"><b>괴물 황태자의 아내가 되었습니다</b></p>
+          <p class="name">꿈결나무 외 2명</p>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- 웹소설베스트-->
+    <section class="container5">
+      <h2 class="section-title5">웹소설 베스트</h2>
+      <h4 class="section-min">더 보기</h4>
+      <div class="book-list">
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_lady.jfif" alt="레이디 투 퀸"></a>
+          <p class="title"><b>레이디 투 퀸</b></p>
+          <p class="name">무소</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_Queen.jfif" alt="여왕 쎄시아의 반바지"></a>
+          <p class="title"><b>여왕 쎄시아의 반바지</b></p>
+          <p class="name">재겸</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_boyfriends.jfif" alt="감방에서 남자주인공을 만났습니다"></a>
+          <p class="title"><b>감방에서 남자주인공을 만났습니다</b></p>
+          <p class="name">문시현</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_twohusband.jfif" alt="두번째 남편이 절륜해서 우울하다"></a>
+          <p class="title"><b>두번째 남편이 절륜해서 우울하다</b></p>
+          <p class="name">지미신</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_wife.jfif" alt="괴물 황태자의 아내가 되었습니다"></a>
+          <p class="title"><b>괴물 황태자의 아내가 되었습니다</b></p>
+          <p class="name">꿈결나무</p>
+        </div>
+        <div class="book-item">
+          <a href="#"><img src="images/webnovel_extra.jfif" alt="엑스트라는 과도한 집착을 사절합니다"></a>
+          <p class="title"><b>엑스트라는 과도한 집착을 사절합니다</b></p>
+          <p class="name">글리제</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 작가 소개 -->
+
+    <section class="serial-section">
+
+
+      <section class="headerss">
+        <h2>연재</h2>
+        <p class="mores">더 보기</p>
+
+      </section>
+
+      <section class="headersss">
+        <h2>강연/북클럽/이벤트</h2>
+        <p class="moress">더 보기</p>
+
+      </section>
+
+      <div class="serial-list">
+        <div class="serial-item">
+          <div class="serial-img">
+            <img src="images/fiction_1.jfif" alt="작가1">
+          </div>
+          <div class="serial-text">
+            <h3 class="serial-title">고백의 시대</h3>
+            <p class="serial-ep">92화. 고백의 시대 3/3</p>
+            <p class="serial-author">이현석 / 위클리 픽션</p>
+          </div>
+        </div>
+
+        <div class="serial-item">
+          <div class="serial-img">
+            <img src="images/fiction_2.jfif" alt="작가2">
+          </div>
+          <div class="serial-text">
+            <h3 class="serial-title">바르셀로나의 유서</h3>
+            <p class="serial-ep">91화. 바르셀로나의 유서 3/3</p>
+            <p class="serial-author">백세희 / 위클리 픽션</p>
+          </div>
+        </div>
+
+        <div class="serial-item">
+          <div class="serial-img">
+            <img src="images/fiction_3.jfif" alt="작가3">
+          </div>
+          <div class="serial-text">
+            <h3 class="serial-title">소도둑 성장기</h3>
+            <p class="serial-ep">- 위클리 픽션 #90 안내</p>
+            <p class="serial-author">함윤이 / 위클리 픽션</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 아하레터 -->
+    <section class="ahaletter-section">
+      <div class="ahaletter-header">
+        <h2 class="title22">아하레터</h2>
+        <a href="#" class="more-link">더 보기</a>
+      </div>
+
+      <div class="ahaletter-list">
+        <div class="card">
+          <img src="images/under_bab.jfif" alt="실패 성공 이미지">
+          <h3>실패에서 제대로 배우⋯</h3>
+          <p>똑같이 실패를 거듭했지만 끝내 성공하는 사람과 못한 사람의 핵심은 ‘얼마나 배웠는가’…</p>
+        </div>
+        <div class="card">
+          <img src="images/under_leter.jfif" alt="실패">
+          <h3>실패가 아니라, 실패한 ⋯</h3>
+          <p>‘도전과 실패’에 관한 조사에 따르면 실패가 ‘성공에 도움이 된다’고 응답한 비율은…</p>
+        </div>
+        <div class="card">
+          <img src="images/under-6.jpg" alt="노트북 작성">
+          <h3>나를 돋보이게 해줄 커⋯</h3>
+          <p>커리어 브랜딩을 위한 글쓰기는 경험과 지식을 정리하고 의미를 부여하는 활동이다…</p>
+        </div>
+        <div class="card">
+          <img src="images/under_vangohe.jfif" alt="대화 이미지">
+          <h3>커리어 브랜딩, 내 일에⋯</h3>
+          <p>커리어 브랜딩은 퍼스널 브랜딩과는 다르게 조직과의 연결을 중시한다. 나 → 조직 →…</p>
+        </div>
+        <div class="card">
+          <img src="images/under_notebook.jfif" alt="스몰 스텝">
+          <h3>나를 지키는 스몰 스텝 ⋯</h3>
+          <p>퇴근 후 무기력감을 극복하고 싶은 당신에게 필요한 건 거창한 변화보다 작은 습관…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">위즈덤하우스</div>
+      <div class="footer-menu">
+        <ul>
+          <li><strong>회사소개</strong></li>
+          <ul class="sub">
+            <li>사업소개</li>
+          <li>조직문화</li>
+          <li>브랜드 스토리</li>
+          </ul>
+        </ul>
+        <ul>
+          <li><strong>고객지원</strong></li>
+          <ul class="sub">
+            <li>공지사항</li>
+          <li>원고투고</li>
+          <li>저작권 안내</li>
+          <li>고객/제휴문의</li>
+          </ul>
+        </ul>
+        <ul>
+          <li><strong>다운로드</strong></li>
+          <ul class="sub">
+            <li>도서 목록</li>
+          <li>키즈 도서 목록</li>
+          <li>도서 자료실</li>
+          </ul>
+        </ul>
+        <ul>
+          <li><strong>공모전</strong></li>
+          <ul class="sub">
+            <li>공모 안내</li>
+          <li>당선 발표</li>
+          <li>수상작</li>
+          </ul>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-info">
+
+        <a href="#"><B>이용약관</B></a> <a href="#"><b>개인정보처리방침</b></a>
+        <br><br>
+        <p class="foono1">(주) 위즈덤하우스 대표자: 최순영 사업자등록번호: 105-87-19009
+          주소: 서울 마포구 양화로 19(합정동, 합정오피스빌딩)</p>
+        <p class="foono2">대표번호: 02-2179-5600 팩스번호: 02-6748-3510
+          E-mail: wisdomhouse@wisdomhouse.co.kr</p>
+
+        <p class="copyright">Copyright © WISDOMHOUSE Inc, All Rights Reserved.</p>
+      </div>
+     <div class="footer-sns">
+  <span class="sns-label">도서</span>
+  <span>📺</span>
+  <span>📸</span>
+  <span>🐦</span>
+  <span class="sns-label">웹툰</span>
+  <span>🐦</span>
+  <span class="sns-label">웹소설</span>
+  <span>🅱️</span>
+</div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
